@@ -1,0 +1,20 @@
+<resources>
+    <style name="Theme.TniAu" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/biru_tua</item>
+        <item name="colorPrimaryVariant">@color/biru_tua</item>
+        <item name="colorOnPrimary">@color/putih</item>
+        <item name="colorSecondary">@color/biru</item>
+        <item name="android:statusBarColor">@color/biru_tua</item>
+    </style>
+
+    <style name="Kolom" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">28dp</item>
+        <item name="boxCornerRadiusTopEnd">28dp</item>
+        <item name="boxCornerRadiusBottomStart">28dp</item>
+        <item name="boxCornerRadiusBottomEnd">28dp</item>
+        <item name="boxStrokeColor">@color/biru_tua</item>
+        <item name="boxBackgroundColor">@color/putih</item>
+        <item name="startIconTint">@color/biru_tua</item>
+        <item name="endIconTint">@color/teks_abu</item>
+    </style>
+</resources>

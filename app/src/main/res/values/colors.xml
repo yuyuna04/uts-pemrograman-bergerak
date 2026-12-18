@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="biru_tua">#12306B</color>
+    <color name="biru">#0B4DA0</color>
+    <color name="biru_garis">#A9C3E6</color>
+    <color name="garis">#D5E2F0</color>
+    <color name="emas">#E0B030</color>
+    <color name="teks">#0B2E6B</color>
+    <color name="teks_abu">#3A4F66</color>
+    <color name="putih">#FFFFFF</color>
+</resources>

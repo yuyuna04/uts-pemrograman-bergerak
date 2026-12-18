@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TNI AU</string>
+
+    <string-array name="status_list">
+        <item>Pilih status</item>
+        <item>Admin</item>
+        <item>User</item>
+    </string-array>
+</resources>
